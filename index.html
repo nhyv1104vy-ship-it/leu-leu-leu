@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise for Duy Khang</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --navy: #101d32;
+  --blue: #263d5c;
+  --light: #e9edf1;
+  --cream: #f5f1e8;
+  --gold: #d5b77b;
+  --muted: #aab7c6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--navy);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(#ffffff55 1px, transparent 1px),
+    radial-gradient(#d5b77b44 1px, transparent 1px);
+  background-size: 85px 85px, 130px 130px;
+  background-position: 0 0, 35px 45px;
+  opacity: .35;
+}
+section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  position: relative;
+}
+.container {
+  width: 100%;
+  max-width: 720px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+.tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 11px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+h1 {
+  font-size: clamp(42px, 8vw, 76px);
+  line-height: 1.12;
+  margin: 15px 0;
+}
+h2 {
+  font-size: clamp(30px, 6vw, 44px);
+  margin: 10px 0 20px;
+}
+.gold { color: var(--gold); }
+.subtitle {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 15px;
+  max-width: 480px;
+  margin: 20px auto 30px;
+}
+button {
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 40px;
+  padding: 14px 28px;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: .5px;
+  cursor: pointer;
+  transition: .25s;
+}
+button:hover {
+  background: transparent;
+  color: var(--gold);
+  transform: translateY(-3px);
+}
+.secondary {
+  background: transparent;
+  color: var(--gold);
+}
+.secondary:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+.small-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 18px;
+}
+.star {
+  position: absolute;
+  color: var(--gold);
+  animation: twinkle 2s infinite alternate;
+}
+@keyframes twinkle {
+  from { opacity: .25; transform: scale(.8); }
+  to { opacity: 1; transform: scale(1.2); }
+}
+.cake {
+  font-size: 105px;
+  margin: 25px 0 10px;
+  filter: drop-shadow(0 12px 22px #0006);
+}
+.candle {
+  font-size: 26px;
+  display: inline-block;
+  margin: 0 4px 12px;
+  transition: .4s;
+}
+.candle.off { opacity: .3; filter: grayscale(1); }
+.letter-card {
+  background: var(--cream);
+  color: var(--navy);
+  border-radius: 18px;
+  padding: 38px 32px;
+  max-width: 560px;
+  margin: 30px auto 0;
+  box-shadow: 0 20px 60px #0005;
+  text-align: left;
+  display: none;
+  animation: appear .7s ease;
+}
+.letter-card p {
+  font-size: 15px;
+  line-height: 1.95;
+}
+.letter-card .sign {
+  text-align: right;
+  color: #8d744b;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  margin-top: 25px;
+}
+.envelope {
+  font-size: 100px;
+  margin: 25px 0;
+  cursor: pointer;
+  transition: .3s;
+}
+.envelope:hover { transform: translateY(-8px) rotate(-4deg); }
+.final-line {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(24px, 5vw, 36px);
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 25px auto;
+}
+footer {
+  color: #718096;
+  font-size: 11px;
+  letter-spacing: 2px;
+  padding: 25px;
+}
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.confetti {
+  position: fixed;
+  top: -15px;
+  z-index: 5;
+  pointer-events: none;
+  animation: fall 3s linear forwards;
+}
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(600deg); opacity: 0; }
+}
+@media(max-width: 500px) {
+  .letter-card { padding: 28px 22px; }
+}
+</style>
+</head>
+<body>
+
+<section id="welcome">
+  <span class="star" style="top:18%;left:15%">✦</span>
+  <span class="star" style="top:25%;right:16%">✧</span>
+  <span class="star" style="bottom:20%;left:22%">✧</span>
+  <div class="container">
+    <div class="tag">A little something for you</div>
+    <h1>Happy Birthday,<br><span class="gold">Duy Khang.</span></h1>
+    <p class="subtitle">
+      Today is all about you.<br>
+      Và có một món quà nhỏ đang chờ ông khám phá.
+    </p>
+    <button onclick="goTo('cake')">Let's begin →</button>
+    <div class="small-note">Made with a little thought & a lot of care.</div>
+  </div>
+</section>
+
+<section id="cake">
+  <div class="container">
+    <div class="tag">Chapter 01 · Make a wish</div>
+    <h2>A wish just for you.</h2>
+    <p class="subtitle">
+      Trước khi bước sang tuổi mới,<br>
+      nhớ dành một điều ước thật đẹp cho bản thân nha.
+    </p>
+    <div id="candles">
+      <span class="candle">🕯️</span>
+      <span class="candle">🕯️</span>
+      <span class="candle">🕯️</span>
+    </div>
+    <div class="cake">🎂</div>
+    <button id="blow" onclick="blowCandles()">Blow the candles ✨</button>
+    <p class="small-note" id="wish">Nhắm mắt lại và ước một điều đi nào.</p>
+    <br><br>
+    <button class="secondary" onclick="goTo('letter')">Continue →</button>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="container">
+    <div class="tag">Chapter 02 · A little letter</div>
+    <h2>Something I want to say.</h2>
+    <p class="subtitle">Có vài điều tui muốn gửi đến ông trong ngày đặc biệt này.</p>
+    <div class="envelope" onclick="openLetter()" id="envelope">✉️</div>
+    <button onclick="openLetter()" id="openBtn">Open your letter</button>
+
+    <div class="letter-card" id="letterCard">
+      <p>Hey Khang,</p>
+      <p>
+        Happy birthday to you! Mong rằng tuổi mới sẽ mang đến cho ông
+        thật nhiều niềm vui, những cơ hội tốt và cả những điều bất ngờ
+        thật đẹp.
+      </p>
+      <p>
+        Tui mong ông luôn giữ được sự nhiệt tình, nụ cười và nét đáng yêu
+        rất riêng của mình. Những ngày không vui thì cũng đừng quá khắt khe
+        với bản thân nhé. You deserve good things, always.
+      </p>
+      <p>
+        Cảm ơn ông vì đã xuất hiện và mang đến cho tui những cuộc trò chuyện
+        dễ chịu trong khoảng thời gian vừa qua. Mong là sau này, khi nhớ về
+        ngày sinh nhật này, ông sẽ nhớ rằng đã có một người dành chút thời gian
+        để chuẩn bị điều nhỏ xíu này cho ông.
+      </p>
+      <p>Enjoy your day, birthday boy. Và nhớ phải thật hạnh phúc đó!</p>
+      <div class="sign">From someone who cares ♡</div>
+    </div>
+    <br>
+    <button class="secondary" onclick="goTo('ending')">One last thing →</button>
+  </div>
+</section>
+
+<section id="ending">
+  <div class="container">
+    <div class="tag">Chapter 03 · Just for you</div>
+    <div style="font-size:65px;margin-bottom:15px">🌙</div>
+    <h2 class="gold">One last wish.</h2>
+    <p class="final-line">
+      Mong tuổi mới sẽ có thật nhiều người khiến ông mỉm cười.
+      <br>
+      <span class="gold">Và hy vọng trong số đó, có tui. ♡</span>
+    </p>
+    <p class="subtitle">
+      Happy birthday once again, Duy Khang.<br>
+      Have the most wonderful year ahead!
+    </p>
+    <button onclick="celebrate()">Make today unforgettable ✨</button>
+    <footer>MADE ESPECIALLY FOR DUY KHANG · WITH CARE</footer>
+  </div>
+</section>
+
+<script>
+function goTo(id) {
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+function blowCandles() {
+  document.querySelectorAll('.candle').forEach(c => {
+    c.classList.add('off');
+    c.textContent = '💨';
+  });
+  document.getElementById('wish').textContent =
+    'Ước gì cũng được, miễn là điều tốt đẹp sẽ tìm đến ông. ✨';
+  document.getElementById('blow').textContent = 'Wish sent ✓';
+  celebrate();
+}
+function openLetter() {
+  document.getElementById('letterCard').style.display = 'block';
+  document.getElementById('envelope').textContent = '💌';
+  document.getElementById('openBtn').style.display = 'none';
+}
+function celebrate() {
+  const symbols = ['✦','✨','★','🤍','✧'];
+  for(let i=0;i<45;i++) {
+    const el = document.createElement('div');
+    el.className = 'confetti';
+    el.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left = Math.random()*100+'vw';
+    el.style.animationDelay = Math.random()*1.5+'s';
+    el.style.fontSize = (12+Math.random()*18)+'px';
+    el.style.color = Math.random()>.5 ? '#d5b77b' : '#e9edf1';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),4500);
+  }
+}
+</script>
+</body>
+</html>
